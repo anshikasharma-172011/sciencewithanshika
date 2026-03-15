@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Life Processes - Science With Anshika</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#eef6ff;
+padding:40px;
+}
+
+h1{
+text-align:center;
+color:#0a66c2;
+}
+
+.box{
+background:white;
+padding:25px;
+margin:25px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.back{
+display:block;
+text-align:center;
+margin-top:30px;
+font-size:18px;
+text-decoration:none;
+color:#0a66c2;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Life Processes</h1>
+
+<div class="box">
+
+<h2>📚 Chapter Notes</h2>
+
+<h3>What are Life Processes?</h3>
+
+<p>
+Life processes are the basic functions that living organisms perform to maintain life. 
+These processes help organisms obtain energy, grow, repair their body and survive.
+</p>
+
+<p>Main life processes are:</p>
+
+<ul>
+<li>Nutrition</li>
+<li>Respiration</li>
+<li>Transportation</li>
+<li>Excretion</li>
+</ul>
+
+<h3>1. Nutrition</h3>
+
+<p>
+Nutrition is the process by which organisms obtain food and use it for energy, growth and repair.
+</p>
+
+<p>Types of nutrition:</p>
+
+<ul>
+<li><b>Autotrophic Nutrition</b> – Plants make their own food.</li>
+<li><b>Heterotrophic Nutrition</b> – Animals depend on other organisms.</li>
+</ul>
+
+<h3>Photosynthesis</h3>
+
+<p>
+Photosynthesis is the process by which green plants prepare food using sunlight, carbon dioxide and water in the presence of chlorophyll.
+</p>
+
+<h3>2. Respiration</h3>
+
+<p>
+Respiration is the process in which food is broken down to release energy.
+</p>
+
+<h3>3. Transportation</h3>
+
+<p>
+Transportation is the movement of water, minerals and food in the body.
+</p>
+
+<p>In plants:</p>
+
+<ul>
+<li>Xylem transports water and minerals.</li>
+<li>Phloem transports food.</li>
+</ul>
+
+<p>In humans:</p>
+
+<ul>
+<li>The heart pumps blood.</li>
+<li>Blood carries oxygen and nutrients.</li>
+</ul>
+
+<h3>4. Excretion</h3>
+
+<p>
+Excretion is the process of removing harmful waste substances from the body.
+</p>
+
+<p>
+In humans the excretory system includes kidneys, ureters, urinary bladder and urethra.
+</p>
+
+</div>
+
+
+<div class="box">
+
+<h2>❓ Doubt Box</h2>
+
+<p><b>Q:</b> What are life processes?</p>
+<p><b>Ans:</b> Life processes are functions necessary to maintain life.</p>
+
+<p><b>Q:</b> What is photosynthesis?</p>
+<p><b>Ans:</b> It is the process by which plants make food using sunlight.</p>
+
+<hr>
+
+<h3>Ask Your Doubt</h3>
+
+<input type="text" id="question" placeholder="Type your doubt here..." style="width:70%;padding:8px;">
+<button onclick="answer()">Submit</button>
+
+<p id="result" style="margin-top:15px;font-weight:bold;"></p>
+
+</div>
+</div>
+
+<div class="box">
+
+<h2>🧠 Science Facts</h2>
+
+<ul>
+<li>The human heart beats about 100,000 times a day.</li>
+<li>Plants release oxygen during photosynthesis.</li>
+<li>The brain uses about 20% of the body's oxygen.</li>
+<li>The human body has about 60,000 miles of blood vessels.</li>
+</ul>
+
+</div>
+
+<a class="back" href="index.html">⬅ Back to Home</a>
+<script>
+
+function answer(){
+
+var q=document.getElementById("question").value.toLowerCase();
+
+var result="Sorry, answer will be added soon.";
+
+if(q.includes("photosynthesis")){
+result="Photosynthesis is the process by which plants make food using sunlight, carbon dioxide and water.";
+}
+
+if(q.includes("nutrition")){
+result="Nutrition is the process by which organisms obtain and use food.";
+}
+
+if(q.includes("respiration")){
+result="Respiration is the process of releasing energy from food.";
+}
+
+document.getElementById("result").innerText=result;
+
+}
+
+</script>
+</body>
+
+</html>

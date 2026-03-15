@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Science With Anshika</title>
+
+<style>
+.logo{
+display:flex;
+align-items:center;
+gap:8px;
+font-family:Trebuchet MS;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+.logo{
+display:flex;
+align-items:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-right:20px;
+font-weight:bold;
+}
+
+body{
+background:#f3f9ff;
+}
+
+/* HEADER */
+
+header{
+background:#0a66c2;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+}
+
+nav{
+display:flex;
+align-items:center;
+}
+
+nav a{
+color:white;
+margin-left:25px;
+text-decoration:none;
+font-size:17px;
+font-weight:bold;
+}
+
+nav a:visited{
+color:white;
+}
+
+nav a:hover{
+color:#dbeaff;
+}
+nav a:visited{
+color:white;
+}
+
+nav a:hover{
+color:#e6f3ff;
+}
+
+<input type="text" id="searchBox" placeholder="Search Chapter..." style="padding:6px; border-radius:6px; border:none; margin-left:20px;">
+<button onclick="searchChapter()">Search</button>
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:80px 20px;
+background:linear-gradient(120deg,#0077ff,#00c6ff);
+color:white;
+}
+.hero h1{
+font-size:48px;
+}
+
+.hero p{
+margin-top:10px;
+font-size:20px;
+}
+
+.hero button{
+margin-top:20px;
+padding:14px 28px;
+border:none;
+border-radius:30px;
+font-size:17px;
+background:white;
+color:#0077ff;
+cursor:pointer;
+transition:0.3s;
+}
+
+.hero button:hover{
+transform:scale(1.1);
+background:#e6f3ff;
+}
+/* FEATURES */
+
+.features{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:60px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:25px;
+width:250px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* CHAPTERS */
+
+.chapters{
+padding:60px;
+text-align:center;
+}
+
+.chapter-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.chapter{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 6px 18px rgba(0,0,0,0.15);
+transition:0.3s;
+}
+
+.chapter:hover{
+transform:translateY(-6px);
+box-shadow:0 12px 25px rgba(0,0,0,0.25);
+}
+.chapter a{
+text-decoration:none;
+color:#0a66c2;
+font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+background:#0a66c2;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<span style="font-size:28px;">🔬</span>
+<span style="font-weight:bold;font-size:26px;letter-spacing:1px;">
+Science With Anshika
+</span>
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="chapters.html">Chapters</a>
+<a href="about.html">About</a>
+
+<input type="text" placeholder="Search Chapter..." 
+style="padding:6px;border-radius:6px;border:none;margin-left:20px;">
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Learn Biology The Easy Way</h1>
+
+<p>Class 10 Biology Notes • Doubt Box • Science Facts</p>
+
+<button onclick="location.href='chapters.html'">
+Explore Chapters
+</button>
+
+</section>
+
+<section class="features">
+
+<div class="card">
+<h3>📚 Easy Notes</h3>
+<p>Simple and short biology notes for Class 10.</p>
+</div>
+
+<div class="card">
+<h3>❓ Doubt Box</h3>
+<p>Find answers to common science doubts.</p>
+<form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="doubt" placeholder="Type your doubt here..." required></textarea>
+    <button type="submit">Submit Doubt</button>
+</form>
+</div>
+
+<div class="card">
+<h3>🧠 Science Facts</h3>
+<p>Interesting facts related to each chapter.</p>
+</div>
+
+</section>
+
+<section class="chapters">
+<h2>Class 10 Biology Chapters</h2>
+
+<div class="chapter-grid">
+
+<div class="chapter">
+<h3>Life Processes</h3>
+<a href="life_processes.html">Open Chapter</a>
+</div>
+
+<div class="chapter">
+<h3>Control and Coordination</h3>
+<a href="contol_coordination.html">Open Chapter</a>
+</div>
+
+<div class="chapter">
+<h3>How do Organisms Reproduce</h3>
+<a href="reproduction.html">Open Chapter</a>
+</div>
+</div>
+
+<div class="chapter">
+<h3>Heredity and Evolution</h3>
+<a href="hereditry & evolution.html">Open Chapter</a>
+</div>
+
+<div class="chapter">
+<h3>Our Environment</h3>
+<a href="our_environment.html ">Open Chapter</a>
+</div>
+<div class="chapter">
+<h3>🌿 Management of Natural Resources</h3>
+<a href="natural_resources.html">Open Chapter</a>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© Science With Anshika</p>
+
+</footer>
+
+<script>
+function searchChapter(){
+    let input = document.getElementById("searchBox").value.toLowerCase();
+    let chapters = {
+        "life processes": "life_processes.html",
+        "control and coordination": "control_coordination.html",
+        "reproduction": "reproduction.html",
+        "heredity and evolution": "heredity.html",
+        "our environment": "our_environment.html",
+        "management of natural resources": "natural_resources.html"
+    };
+    if(chapters[input]){
+        window.location.href = chapters[input];
+    } else {
+        alert("Chapter not found! Check spelling.");
+    }
+}
+</script>
+
+</body>
+
+</html>
